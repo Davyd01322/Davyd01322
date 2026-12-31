@@ -15,6 +15,7 @@ Computer Engineering student working with **Embedded Systems**, **Digital Design
 - **Simulation:** Icarus Verilog (iverilog, vvp), GTKWave
 - **ASIC flow:** OpenLane with SkyWater SKY130 (130 nm) PDK
 - Testbenches, waveform analysis and synthesis verification
+example project: https://github.com/Davyd01322/RV32BL.git
 
 ## ☕ Backend
 

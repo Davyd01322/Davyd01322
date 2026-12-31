@@ -10,7 +10,9 @@ Computer Engineering student working with **Embedded Systems**, **Digital Design
 - **Peripherals:** GPIO, PWM
 
 lessons with stm32f103c8t6: https://github.com/Davyd01322/Microcontrolers-Practices.git
+
 web controller car with esp8266: https://github.com/Davyd01322/Web-Controller-Car.git 
+
 lessons with BeagleBone Black: https://github.com/Davyd01322/TPSEI.git
 
 ## 🧠 Digital Design

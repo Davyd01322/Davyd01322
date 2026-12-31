@@ -8,6 +8,7 @@ Computer Engineering student working with **Embedded Systems**, **Digital Design
 - **Boards and MCUs:** STM32F103C8T6, ESP32, ESP8266, BeagleBone Black
 - **Protocols:** UART, SPI, I2C
 - **Peripherals:** GPIO, PWM
+lessons with stm32f103c8t6: https://github.com/Davyd01322/Microcontrolers-Practices.git 
 
 ## 🧠 Digital Design
 

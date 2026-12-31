@@ -1,25 +1,24 @@
 # Hi, my name is Davyd Pinheiro 👋
 
-Computer Engineering student working with **Embedded Systems**, **Java Backend** and **Digital Design**.
+Computer Engineering student working with **Embedded Systems**, **Digital Design** and **Java Backend**.
 
-## 🛠️ What I do
+## 🔌 Embedded Systems
 
-**🔌 Embedded Systems**
-- Firmware development in C and C++
+- **Languages:** C, C++
+- **Boards and MCUs:** STM32F103C8T6, ESP32, ESP8266, BeagleBone Black
+- **Protocols:** UART, SPI, I2C
+- **Peripherals:** GPIO, PWM
 
-**☕ Backend**
-- Backend development with Java
+## 🧠 Digital Design
 
-**🧠 Digital Design**
-- Hardware description (HDL)
-- Simulation with testbenches and waveform analysis
-- Synthesis verification
+- **HDL:** Verilog, VHDL
+- **Simulation:** Icarus Verilog (iverilog, vvp), GTKWave
+- **ASIC flow:** OpenLane with SkyWater SKY130 (130 nm) PDK
+- Testbenches, waveform analysis and synthesis verification
 
-## 💻 Languages
+## ☕ Backend
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+- Java, JDBC, PostgreSQL, HTML
 
 ## 🌱 Currently
 
@@ -29,4 +28,3 @@ Computer Engineering student working with **Embedded Systems**, **Java Backend**
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/davyd-pinheiro-15ba28282)
-Contact: www.linkedin.com/in/davyd-pinheiro-15ba28282
